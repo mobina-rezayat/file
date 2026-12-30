@@ -2,8 +2,8 @@ try:
     file = open("students.txt", "w")
     file.write("Sara\n")
     file.write("Ali\n")
-    file.write("Reza\n")
-    file.write("Mina\n")
+    file.write("Ava\n")
+    file.write("Mobina\n")
 
     file.close()
     file = open("students.txt", "r")
